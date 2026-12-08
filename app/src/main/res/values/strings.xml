@@ -1,0 +1,174 @@
+<resources>
+    <string name="app_name">БС Монитор</string>
+
+    <!-- Navigation tabs -->
+    <string name="nav_monitor">Монитор</string>
+    <string name="nav_history">Журнал</string>
+    <string name="nav_settings">Настройки</string>
+
+    <!-- Core Whitelist Status Labels -->
+    <string name="status_whitelist_active">Есть БС</string>
+    <string name="status_no_whitelist">Нет БС</string>
+    <string name="status_internet_down">Нет интернета</string>
+    <string name="status_wifi_standby">Wi-Fi · ожидание</string>
+    <string name="status_no_network">Нет сети</string>
+    <string name="status_checking">Проверка…</string>
+    <string name="status_idle">Монитор остановлен</string>
+
+    <!-- Core Whitelist Status Descriptions -->
+    <string name="desc_whitelist_active">Белые списки активны: ya.ru отвечает, но прямой запрос к внешнему серверу заблокирован.</string>
+    <string name="desc_no_whitelist">Белые списки сняты: прямой доступ к внешнему серверу открыт без VPN.</string>
+    <string name="desc_internet_down">Интернет полностью отключён: не отвечают ни внешний сервер, ни базовый ya.ru.</string>
+    <string name="desc_wifi_standby">Подключен Wi-Fi. Проверка белых списков возобновится автоматически на мобильной сети.</string>
+    <string name="desc_no_network">Нет активного подключения к сети.</string>
+    <string name="desc_checking">Параллельная прямая проверка внешнего и базового серверов…</string>
+    <string name="desc_idle">Запустите фоновый мониторинг для ежеминутной проверки и беззвучных уведомлений.</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_name">Статус белых списков (беззвучно)</string>
+    <string name="notif_channel_desc">Ежеминутное беззвучное обновление статуса «Есть БС» / «Нет БС» без звука и вибрации.</string>
+    <string name="notif_action_check_now">Проверить сейчас</string>
+    <string name="notif_action_stop">Остановить</string>
+    <string name="notif_starting_title">БС Монитор запущен</string>
+    <string name="notif_starting_text">Выполняется первичная проверка…</string>
+
+    <!-- Actions -->
+    <string name="action_start_monitoring">Запустить мониторинг</string>
+    <string name="action_stop_monitoring">Остановить мониторинг</string>
+    <string name="action_check_now">Проверить сейчас</string>
+    <string name="action_clear_history">Очистить журнал</string>
+    <string name="action_cancel">Отмена</string>
+    <string name="action_confirm_clear">Очистить</string>
+    <string name="action_grant_notification">Разрешить уведомления</string>
+    <string name="action_open_notif_settings">Настройки канала</string>
+    <string name="action_open_battery_settings">Батарея и фон</string>
+
+    <!-- Monitor Screen Labels -->
+    <string name="label_network_mobile">Мобильный интернет</string>
+    <string name="label_network_wifi">Wi-Fi</string>
+    <string name="label_network_ethernet">Ethernet</string>
+    <string name="label_network_none">Нет сети</string>
+    <string name="label_vpn_direct">Напрямую (без VPN)</string>
+    <string name="label_vpn_warning">Обнаружен VPN · исключите это приложение</string>
+    <string name="label_target_host">Внешний узел</string>
+    <string name="label_baseline_host">Базовый узел</string>
+    <string name="label_dual_probe_title">Параллельный пинг</string>
+    <string name="label_probe_ok">Доступен</string>
+    <string name="label_probe_fail">Недоступен</string>
+    <string name="label_probe_waiting">Ожидание</string>
+    <string name="label_latency">Задержка</string>
+    <string name="label_next_check">След. проверка</string>
+    <string name="label_last_update">Обновлено</string>
+    <string name="label_silent_preview_title">Беззвучное уведомление</string>
+    <string name="label_silent_preview_badge">ВСЕГДА БЕЗ ЗВУКА</string>
+    <string name="label_recent_timeline">История последних проверок</string>
+    <string name="label_no_timeline_yet">Здесь появится лента проверок после первого запуска.</string>
+    <string name="label_permission_banner_title">Нужно разрешение на уведомления</string>
+    <string name="label_permission_banner_body">Разрешите отправку уведомлений, чтобы статус «Есть БС» / «Нет БС» обновлялся в шторке каждую минуту без звука.</string>
+    <string name="label_vpn_banner_title">Приложение идёт через VPN</string>
+    <string name="label_vpn_banner_body">Включите раздельное туннелирование в вашем VPN-клиенте и добавьте «БС Монитор» в исключения, чтобы проверка шла напрямую через сотовую сеть.</string>
+
+    <!-- History Screen -->
+    <string name="history_title">Журнал проверок</string>
+    <string name="filter_all">Все</string>
+    <string name="filter_changes">Смены</string>
+    <string name="filter_active">Есть БС</string>
+    <string name="filter_clear">Нет БС</string>
+    <string name="filter_offline">Нет инета</string>
+    <string name="stat_total_checks">Проверок</string>
+    <string name="stat_clear_share">Без БС</string>
+    <string name="stat_avg_ping">Средний пинг</string>
+    <string name="history_empty_title">Журнал пока пуст</string>
+    <string name="history_empty_body">Нажмите «Проверить сейчас» или запустите ежеминутный мониторинг, чтобы отслеживать момент снятия белых списков.</string>
+    <string name="clear_dialog_title">Очистить журнал?</string>
+    <string name="clear_dialog_body">Все сохранённые записи проверок будут удалены с устройства.</string>
+    <string name="badge_status_change">Смена статуса</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Настройки мониторинга</string>
+    <string name="settings_target_section">Внешний сервер (проверка БС)</string>
+    <string name="settings_target_hint">Например: google.com</string>
+    <string name="settings_target_helper">Запрос выполняется напрямую по HTTPS из сокета приложения, без Chrome и сервисов Google.</string>
+    <string name="settings_baseline_section">Базовый сервер (проверка интернета)</string>
+    <string name="settings_baseline_hint">Например: ya.ru</string>
+    <string name="settings_baseline_helper">Пингуется параллельно: если он работает, а внешний нет — «Есть БС». Если не работают оба — «Нет интернета».</string>
+    <string name="settings_save_host">Применить</string>
+    <string name="settings_interval_section">Интервал проверки</string>
+    <string name="settings_timeout_section">Таймаут ожидания</string>
+    <string name="settings_mobile_only_title">Только на мобильном интернете</string>
+    <string name="settings_mobile_only_desc">На Wi-Fi проверка ставится на паузу, чтобы не давать ложный статус «Нет БС».</string>
+    <string name="settings_notifications_section">Беззвучные уведомления и фон</string>
+    <string name="settings_notifications_desc">Канал без звука и вибрации, уведомление закреплено в шторке и не смахивается во время работы мониторинга.</string>
+    <string name="settings_vpn_guide_title">Как настроить с VPN</string>
+    <string name="settings_vpn_guide_body">1. Откройте ваш VPN-клиент (Amnezia, v2rayNG, Nekobox, Outline и т.п.).\n2. В разделе «Раздельное туннелирование / Приложения» исключите «БС Монитор».\n3. Приложение использует собственный HTTPS-клиент и никогда не делегирует запросы в Chrome или сервисы Google.</string>
+    <string name="settings_error_invalid_host">Введите корректный домен или IP-адрес</string>
+
+    <!-- Quick Settings, Boot, Logging & Themes -->
+    <string name="qs_tile_off">Выкл</string>
+    <string name="settings_theme_section">Тема оформления</string>
+    <string name="theme_navy">Синяя</string>
+    <string name="theme_dark">Тёмная</string>
+    <string name="theme_amoled">AMOLED</string>
+    <string name="theme_light">Светлая</string>
+    <string name="settings_system_section">Автозапуск, шторка и логи</string>
+    <string name="settings_autostart_title">Автозапуск при включении телефона</string>
+    <string name="settings_autostart_desc">Мониторинг автоматически запустится в фоне сразу после перезагрузки устройства.</string>
+    <string name="settings_logging_title">Ведение журнала проверок</string>
+    <string name="settings_logging_desc">Сохранять историю всех проверок на устройстве. Отключите, если нужны только живые уведомления.</string>
+    <string name="settings_qs_tile_title">Иконка в шторке быстрых настроек</string>
+    <string name="settings_qs_tile_desc">Добавьте плитку «БС Монитор» рядом с Wi-Fi, чтобы включать и выключать мониторинг в одно касание.</string>
+    <string name="action_add_qs_tile">Добавить плитку в шторку</string>
+    <string name="qs_tile_added_hint">Плитка добавлена в шторку быстрых настроек</string>
+    <string name="qs_tile_manual_hint">Откройте шторку, нажмите редактировать (карандаш) и перетащите плитку «БС Монитор».</string>
+    <string name="history_logging_disabled_banner">Запись логов отключена в настройках. Новые проверки сейчас не сохраняются.</string>
+
+    <!-- GitHub Releases Auto-Update -->
+    <string name="update_dialog_badge">ДОСТУПНО ОБНОВЛЕНИЕ</string>
+    <string name="update_dialog_title">Новая версия БС Монитор</string>
+    <string name="update_dialog_install">Установить</string>
+    <string name="update_dialog_skip">Пропустить обновление</string>
+    <string name="update_dialog_later">Позже</string>
+    <string name="update_dialog_no_notes">Свежая сборка с GitHub Releases готова к загрузке и установке.</string>
+    <string name="settings_updates_section">Обновления (GitHub)</string>
+    <string name="settings_autoupdate_title">Автопроверка обновлений</string>
+    <string name="settings_autoupdate_desc">Проверять свежие релизы в EVERKSNSJ/bs-monitor при открытии приложения.</string>
+    <string name="action_check_updates">Проверить обновления</string>
+    <string name="update_status_checking">Проверка релизов…</string>
+    <string name="update_status_up_to_date">У вас установлена последняя версия</string>
+    <string name="update_status_error">Не удалось проверить обновления</string>
+    <string name="update_current_version_label">Текущая версия</string>
+
+    <!-- Clash Mi / Mihomo Auto-Switch -->
+    <string name="clash_section_title">Автопереключение Clash Mi</string>
+    <string name="clash_enable_title">Автопереключение групп при БС</string>
+    <string name="clash_enable_desc">Автоматически меняет узлы в Clash Mi / Mihomo (ИИ, YouTube, Основной) при появлении или снятии белых списков.</string>
+    <string name="clash_api_url_label">Адрес External Controller</string>
+    <string name="clash_api_url_hint">http://127.0.0.1:9090</string>
+    <string name="clash_secret_label">Secret (если задан)</string>
+    <string name="clash_secret_hint">Оставьте пустым, если без пароля</string>
+    <string name="clash_action_fetch_groups">Подключиться и загрузить группы</string>
+    <string name="clash_status_connecting">Подключение к Clash Mi…</string>
+    <string name="clash_rules_title">Правила групп (AI, YouTube и др.)</string>
+    <string name="clash_rules_empty">Добавьте одну или несколько Selector-групп: для каждой укажите обычный сервер и сервер для БС.</string>
+    <string name="clash_action_add_rule">Добавить правило</string>
+    <string name="clash_dialog_add_title">Правило для группы Clash Mi</string>
+    <string name="clash_field_group">Группа (Selector)</string>
+    <string name="clash_field_normal_node">Сервер при «Нет БС»</string>
+    <string name="clash_field_bs_node">Сервер при «Есть БС»</string>
+    <string name="clash_action_save_rule">Сохранить</string>
+    <string name="clash_debounce_title">Защита от ложных срабатываний</string>
+    <string name="clash_debounce_desc">Сколько проверок подряд статус должен подтвердиться перед переключением.</string>
+    <string name="clash_close_conn_title">Сбрасывать зависшие соединения</string>
+    <string name="clash_close_conn_desc">Закрывать старые сокеты (DELETE /connections), чтобы YouTube и ИИ сразу перешли на новый узел.</string>
+    <string name="clash_wifi_normal_title">Обычные серверы на Wi-Fi</string>
+    <string name="clash_wifi_normal_desc">Возвращать обычные узлы сразу при переходе на Wi-Fi.</string>
+    <string name="clash_test_normal">Тест: Обычный</string>
+    <string name="clash_test_bs">Тест: БС</string>
+    <string name="clash_guide_title">Как включить API в Clash Mi</string>
+    <string name="clash_guide_body">1. В Clash Mi откройте настройки ядра и включите External Controller (127.0.0.1:9090).\n2. Добавьте «БС Монитор» в исключения VPN (Per-App Proxy), чтобы проверки БС шли напрямую.\n3. Для каждого направления (ИИ, YouTube, Основной) используйте группу типа select (Selector) с обычным и БС-сервером внутри.</string>
+    <string name="clash_live_card_title">Clash Mi · Автопереключение</string>
+    <string name="clash_mode_normal">Обычный режим</string>
+    <string name="clash_mode_bs">Режим БС</string>
+    <string name="clash_mode_waiting">Ожидание триггера</string>
+    <string name="clash_error_invalid_url">Укажите корректный адрес, например http://127.0.0.1:9090</string>
+</resources>
